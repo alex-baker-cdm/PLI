@@ -1,0 +1,18 @@
+MAIN: PROCEDURE OPTIONS(MAIN);
+/* declarations */
+    DECLARE INFILE FILE IN, OUTFILE FILE OUT;
+    DECLARE IN_FILENAME CHAR(50) INIT('input.txt'), OUT_FILENAME CHAR(50) INIT('output.txt');
+    DECLARE LINE CHAR(100);
+    /* procedure */
+    INFILE = INFILE(IN_FILENAME);
+    OUTFILE = OUTFILE(OUT_FILENAME);
+    /* perform loop */
+    DO WHILE(NOT(EOF(INFILE)));
+        GET FILE INFILE INTO LINE;
+        PUT FILE OUTFILE LINE;
+    /* end procedure */
+    END;
+
+    PUT SKIP LIST('File copied successfully!');
+/* end program */
+END MAIN;
