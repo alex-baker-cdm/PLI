@@ -1,0 +1,9 @@
+MAIN: PROCEDURE OPTIONS(MAIN);
+    /* Declarations */
+    DECLARE CURRENT_DATE CHAR(10), CURRENT_TIME CHAR(8);
+    CURRENT_DATE = DATE('MDY');
+    CURRENT_TIME = TIME('HMS');
+    /* Print details of date and time */
+    PUT SKIP LIST('Current date:', CURRENT_DATE);
+    PUT SKIP LIST('Current time:', CURRENT_TIME);
+END MAIN;
