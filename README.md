@@ -1,5 +1,9 @@
 # PL/I (Programming Language One)
 
+<div id="header" align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHY1MGxrdW83Z25zdDhwb29lcm0zc29vcWhtODVnZXJkcHdycHl2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9jNziFTMfzSumAw/giphy.gif" width = "300"/>
+</div>
+
 ## Overview
 PL/I (Programming Language One) is a high-level programming language developed in the 1960s primarily for scientific, engineering, and business applications. It was designed to be a versatile language capable of handling a wide range of tasks, from system programming to application development. PL/I was developed by IBM as part of its effort to create a universal programming language that could address the diverse needs of its customers.
 
