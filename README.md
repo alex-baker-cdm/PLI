@@ -1,7 +1,7 @@
 # PL/I (Programming Language One)
 
 <div id="header" align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHY1MGxrdW83Z25zdDhwb29lcm0zc29vcWhtODVnZXJkcHdycHl2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9jNziFTMfzSumAw/giphy.gif" width = "300"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHY1MGxrdW83Z25zdDhwb29lcm0zc29vcWhtODVnZXJkcHdycHl2cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ov9jNziFTMfzSumAw/giphy.gif" width = "400"/>
 </div>
 
 ## Overview
