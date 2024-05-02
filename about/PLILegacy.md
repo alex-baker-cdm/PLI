@@ -18,5 +18,4 @@ Despite its historical significance, PL/I-based legacy systems present several c
 - **Security Risks**: Legacy systems may pose security risks due to outdated software components and lack of support for modern security standards.
 - **Limited Flexibility**: Legacy PL/I systems may lack the flexibility and scalability needed to adapt to evolving business requirements and technological advancements.
 
-## Conclusion
 Despite its declining popularity in contemporary software development, PL/I remains deeply rooted in legacy systems across various industries. The longevity of PL/I-based legacy systems underscores the challenges and complexities associated with modernizing outdated software infrastructure. While organizations continue to grapple with the maintenance and management of legacy PL/I systems, the historical significance of PL/I in shaping the landscape of programming languages and legacy computing remains undeniable.
