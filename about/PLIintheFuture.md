@@ -2,14 +2,17 @@
 
 ## PL/I
 - **History**: Developed in the 1960s by IBM, PL/I (Programming Language One) was designed as a versatile and comprehensive programming language for scientific, engineering, and business applications.
+- **Current Toolchain**: The latest stable compiler is **IBM Enterprise PL/I for z/OS V6.1** (GA: October 2023). Alternative compilers include **Iron Spring PL/I** (Linux/Windows) and **pl1gcc** (experimental GCC frontend).
 - **Features**:
   - Comprehensive feature set for data manipulation, structured programming, and input/output operations.
   - Strong typing and extensive support for array processing and complex data structures.
   - Historically used in legacy systems, particularly on IBM mainframe computers.
+  - Modern compiler (V6.1) adds 64-bit support, UTF-8/Unicode handling, and XML/JSON built-ins.
 - **Challenges**:
-  - Outdated technology stack and architecture may pose integration and maintenance challenges.
+  - Primarily tied to IBM z/OS mainframe environments for production use.
   - Limited availability of skilled developers proficient in PL/I.
   - High maintenance costs and security risks associated with legacy systems.
+  - Toolchain is commercially licensed (IBM Enterprise PL/I); open-source alternatives have limited feature coverage.
 
 ## Modern Alternatives
 
@@ -45,5 +48,11 @@
   - Higher developer productivity due to its simplicity and ease of learning.
   - Rich ecosystem of libraries and frameworks for a wide range of tasks.
   - Cross-platform compatibility and broad community support.
+
+## Migration Considerations
+When evaluating a migration from PL/I (currently supported by IBM Enterprise PL/I for z/OS V6.1) to a modern language, organizations should consider:
+- **Incremental modernization**: IBM's z/OS platform supports interoperability between PL/I and modern languages (e.g., via IBM Open Enterprise SDK for Go/Python), allowing gradual migration rather than a full rewrite.
+- **Business logic complexity**: Legacy PL/I systems often embed decades of business logic that is difficult to fully replicate in a rewrite.
+- **Compiler support lifecycle**: IBM Enterprise PL/I V6.1 is actively maintained, so organizations are not forced to migrate immediately.
 
 While PL/I served as a powerful programming language for its time, modern alternatives such as Go, Rust, and Python offer compelling features and advantages that make them attractive replacements for legacy PL/I systems. These modern languages provide better developer productivity, improved safety guarantees, stronger community support, and enhanced scalability, addressing many of the challenges associated with maintaining and modernizing legacy PL/I-based applications.

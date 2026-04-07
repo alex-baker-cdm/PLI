@@ -12,7 +12,8 @@ PL/I (Programming Language One) is a high-level programming language developed i
 - **1966**: The first official release of PL/I, known as PL/I F, was made available. It included features for structured programming, data manipulation, and input/output operations.
 - **1976**: PL/I gained ANSI (American National Standards Institute) standardization, which helped promote its adoption across different computing environments.
 - **1981**: IBM released PL/I for VM and VSE, making the language accessible on a wider range of IBM operating systems.
-- **1989**: The latest standardized version of PL/I, known as PL/I-90, was released. It introduced additional features such as dynamic memory allocation and enhanced support for structured programming.
+- **1989**: The ANSI/ISO standardized version of PL/I, known as PL/I-90 (ANSI X3.74-1987 / ISO 6160:1979 revision), was released. It introduced additional features such as dynamic memory allocation and enhanced support for structured programming.
+- **2000s–present**: IBM continues to actively develop the **IBM Enterprise PL/I for z/OS** compiler, which is the primary commercial PL/I toolchain in use today. The latest stable release is **IBM Enterprise PL/I for z/OS V6.1** (GA: October 2023), which supports modern z/OS environments and includes significant language extensions beyond the PL/I-90 standard.
 
 ## Use Cases
 PL/I has been used in various domains and industries, including:
@@ -21,8 +22,33 @@ PL/I has been used in various domains and industries, including:
 - **Government and Defense**: Government agencies and defense organizations often rely on PL/I for developing software systems handling complex calculations, simulations, and data processing tasks.
 - **Scientific and Engineering Applications**: PL/I's capabilities for handling numerical computations and data manipulation make it suitable for scientific and engineering applications, such as simulations and modeling.
 
+## Recommended Toolchain (Latest Stable)
+
+PL/I does not follow a traditional LTS (Long-Term Support) release cycle like modern languages. Instead, IBM provides ongoing support through its commercial compiler product line. The recommended toolchain for PL/I development is:
+
+| Component | Version | Notes |
+|---|---|---|
+| **IBM Enterprise PL/I for z/OS** | **V6.1** (latest stable, GA October 2023) | Primary commercial compiler for z/OS mainframes |
+| **IBM Open Enterprise SDK for Go / Python** | Latest | For modernization and interoperability on z/OS |
+| **Iron Spring PL/I** | Latest | Open-source alternative for Linux/Windows development |
+| **PL/I-90 (ANSI/ISO Standard)** | 1987/1989 | Language standard baseline |
+
+### IBM Enterprise PL/I for z/OS V6.1 Highlights
+- Runs on z/OS V2.4 and later with 64-bit support
+- Enhanced UTF-8 and Unicode handling
+- Improved XML and JSON processing built-ins
+- Better integration with z/OS Language Environment and CICS/IMS
+- Performance optimizations leveraging modern IBM Z hardware (z16)
+- Backward-compatible with PL/I for MVS and VM, and Enterprise PL/I V5.x code
+
+### Alternative Compilers
+- **Iron Spring PL/I**: A PL/I compiler for Linux and Windows that supports a substantial subset of the PL/I language. Useful for learning and development outside of a mainframe environment.
+- **PL/I for GCC (pl1gcc)**: An experimental open-source frontend for GCC supporting a subset of PL/I syntax.
+
+> **Note**: The code examples in this repository are written to be broadly compatible with the PL/I-90 standard and should compile on both IBM Enterprise PL/I and alternative compilers with minimal modifications.
+
 ## Conclusion
-While the popularity of PL/I has declined over the years with the emergence of newer programming languages and technologies, it continues to be used in legacy systems and environments where it has been historically entrenched. Despite its limitations, PL/I remains a significant part of computing history and continues to play a role in certain niche applications and industries.
+While the popularity of PL/I has declined over the years with the emergence of newer programming languages and technologies, it continues to be used in legacy systems and environments where it has been historically entrenched. The active development of IBM Enterprise PL/I for z/OS V6.1 demonstrates that PL/I remains a supported and evolving platform for enterprise mainframe computing. Despite its niche status, PL/I continues to play a critical role in industries such as financial services, government, and defense.
 
 # Understanding Legacy Systems
 
